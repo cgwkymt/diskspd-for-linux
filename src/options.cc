@@ -3,6 +3,7 @@
 
 #include <limits>
 #include <cstring>
+#include <cstdint>
 #include <cstdio>
 #include <cstdlib>
 #include<argp.h>
